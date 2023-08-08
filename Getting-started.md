@@ -1,0 +1,5 @@
+# Installation
+1. Download the plugin from Spigot
+2. Stop your server
+3. place a **.jar** file in *yourserver/plugins*
+4. Restart the server
